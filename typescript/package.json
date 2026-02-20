@@ -56,7 +56,7 @@
         "@goat-sdk/wallet-evm": "0.3.0",
         "@goat-sdk/wallet-viem": "0.3.0",
         "@solana/web3.js": "1.95.8",
-        "ai": "4.3.16",
+        "ai": "5.0.52",
         "bs58": "^6.0.0",
         "commander": "13.0.0",
         "tweetnacl": "^1.0.3",
