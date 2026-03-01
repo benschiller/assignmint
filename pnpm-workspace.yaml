@@ -13,7 +13,7 @@ catalog:
     "@solana/spl-token": 0.4.9
     "@solana/web3.js": 1.98.0
     ai: 4.0.3
-    "@langchain/core": 0.3.6
+    "@langchain/core": 0.3.80
     postchain-client: 1.20.1
     "@chromia/ft4": 1.0.1
     "@lit-protocol/lit-node-client": "7.0.2"
@@ -24,5 +24,5 @@ catalog:
     "@lit-protocol/contracts-sdk": "7.0.2"
     "@lit-protocol/misc": "7.0.2"
     "@lit-protocol/wrapped-keys": "7.0.2"
-    "@modelcontextprotocol/sdk": "1.0.4"
+    "@modelcontextprotocol/sdk": "1.26.0"
     "radix-web3.js": "0.3.1"
